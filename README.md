@@ -1,4 +1,4 @@
-![banner](https://github.com/hellojulian/mobile-starter-kit/blob/main/banner.jpg)
+![banner](readme-images/banner-rounded.svg)
 
 A Mobile app starter kit featuring a clean and well-organized design system. Crafted with [NativeWind v4](https://www.nativewind.dev/) and accessibility in mind, `react-native-reusables` is open source, offering a foundation for developing your own high-quality component library. If you'd like access to the Figma UI Kit, please send me a message and we can discuss things further.
 
