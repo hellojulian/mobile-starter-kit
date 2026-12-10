@@ -1,27 +1,62 @@
-![banner](readme-images/banner-rounded.svg)
+<div align="center">
 
-A Mobile app starter kit featuring a clean and well-organized design system. Crafted with [NativeWind v4](https://www.nativewind.dev/) and accessibility in mind, `react-native-reusables` is open source, offering a foundation for developing your own high-quality component library. If you'd like access to the Figma UI Kit, please send me a message and we can discuss things further.
+<img src="readme-images/banner-rounded.svg" alt="Mobile App Starter Kit showcase" width="100%">
+
+# Mobile App Starter Kit · React Native
+
+**Design in Figma. Build in React Native.**
+
+A reusable mobile interface foundation built with React Native, NativeWind v4 and React Native Reusables.
+
+[**Explore documentation**](https://hellojulian.github.io/msk/) · [Figma design system](https://www.figma.com/design/bvo3Wk0Vxi5PeiVGgfibJk/Official-Mobile-App-Starter-Kit?node-id=8161-36633) · [React Native Reusables](https://rnr-docs.vercel.app/)
+
+</div>
 
 ---
 
-### 📖 Documentation
-- [MSK Docs](https://hellojulian.github.io/msk/)
-- [React Native Reusables](https://rnr-docs.vercel.app/)
+## From design to working interfaces
 
----
+Mobile App Starter Kit brings together a reusable mobile design language and a native development foundation. The companion design system documents components, design tokens, appearance modes and accessibility guidance.
 
-### 🚀 How to Use
+- **React Native components:** a starting point for building native mobile interfaces.
+- **NativeWind v4:** utility-based styling for React Native.
+- **Design-to-code alignment:** companion Figma resources and design system documentation.
+- **Accessibility:** design guidance for inclusive mobile experiences.
 
-### How to use
+## Design and implementation
 
-Install project/dependencies
+Jules Conway created the companion Figma design system and documentation at Studio Hola, focusing on reusable mobile patterns and the transition from design to implementation. This code repository builds on the open-source React Native Reusables project; see the upstream documentation and applicable licences for its original components and contributors.
 
-```bash
+## Getting started
+
+Install the project dependencies:
+
+```sh
 pnpm i
 ```
 
-Run app
+Run the showcase application:
 
-```bash
+```sh
 pnpm dev:showcase
 ```
+
+## Resources
+
+| Resource | Description |
+| :--- | :--- |
+| [MSK documentation](https://hellojulian.github.io/msk/) | Design foundations, components and usage guidance |
+| [Documentation repository](https://github.com/hellojulian/msk) | Companion design system website |
+| [React Native Reusables](https://rnr-docs.vercel.app/) | Upstream component library and documentation |
+
+For access to the Figma UI kit, [contact Studio Hola](https://studiohola.au/).
+
+---
+
+<div align="center">
+
+**Studio Hola**
+
+[Studio Hola](https://studiohola.au/) · [GitHub profile](https://github.com/hellojulian)
+
+</div>
